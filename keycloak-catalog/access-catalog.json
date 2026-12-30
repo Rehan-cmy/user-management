@@ -1,0 +1,364 @@
+{
+    "version":  1,
+    "permissions":  [
+                        {
+                            "key":  "api.admin.access.read",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "GET /api/admin/access-matrix",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.admin.access.update",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "PUT /api/admin/access-matrix",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.admin.users.list",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "GET /api/admin/users",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.admin.users.role",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "PUT /api/admin/users/{id}/role",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.admin.users.status",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "PUT /api/admin/users/{id}/status",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.company.all.list",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "GET /api/company/all",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.company.read",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "GET /api/company",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.company.read-by-id",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "GET /api/company/{id}",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.company.update",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "PUT /api/company",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.dashboard.cache-clear",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "DELETE /api/dashboard/cache",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.dashboard.product",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "GET /api/dashboard/product/{id}",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.dashboard.redis-info",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "GET /api/dashboard/redis-info",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.dashboard.stats",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "GET /api/dashboard/stats",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.dashboard.users-summary",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "GET /api/dashboard/users-summary",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.permissions.me",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "GET /api/permissions/me",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.users.me.read",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "GET /api/users/me",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "api.users.me.update",
+                            "type":  "API",
+                            "parent":  null,
+                            "description":  "PUT /api/users/me",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "app.cache-dashboard",
+                            "type":  "APPLICATION",
+                            "parent":  null,
+                            "description":  "Cache Dashboard application",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "app.employer-portal",
+                            "type":  "APPLICATION",
+                            "parent":  null,
+                            "description":  "Employer Portal application",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "app.help-desk",
+                            "type":  "APPLICATION",
+                            "parent":  null,
+                            "description":  "Help Desk application",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "usermgmt",
+                            "type":  "APPLICATION",
+                            "parent":  null,
+                            "description":  "Root application",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "usermgmt.admin",
+                            "type":  "PAGE",
+                            "parent":  "usermgmt",
+                            "description":  "Admin page",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "usermgmt.admin.change-role",
+                            "type":  "ACTION",
+                            "parent":  "usermgmt.admin",
+                            "description":  "Change role action",
+                            "userGrantRequired":  true,
+                            "active":  true
+                        },
+                        {
+                            "key":  "usermgmt.admin.toggle-status",
+                            "type":  "ACTION",
+                            "parent":  "usermgmt.admin",
+                            "description":  "Toggle status action",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "usermgmt.dashboard",
+                            "type":  "PAGE",
+                            "parent":  "usermgmt",
+                            "description":  "Dashboard page",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "usermgmt.dashboard.clear-cache",
+                            "type":  "ACTION",
+                            "parent":  "usermgmt.dashboard",
+                            "description":  "Clear cache action",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "usermgmt.employer",
+                            "type":  "PAGE",
+                            "parent":  "usermgmt",
+                            "description":  "Employer page",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "usermgmt.employer.save-company",
+                            "type":  "ACTION",
+                            "parent":  "usermgmt.employer",
+                            "description":  "Save company action",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "usermgmt.profile",
+                            "type":  "PAGE",
+                            "parent":  "usermgmt",
+                            "description":  "User profile page",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "usermgmt.profile.activity",
+                            "type":  "SUBMENU",
+                            "parent":  "usermgmt.profile",
+                            "description":  "Profile activity",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "usermgmt.profile.overview",
+                            "type":  "SUBMENU",
+                            "parent":  "usermgmt.profile",
+                            "description":  "Profile overview",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "usermgmt.profile.reports",
+                            "type":  "SUBMENU",
+                            "parent":  "usermgmt.profile",
+                            "description":  "Profile reports",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "usermgmt.profile.save",
+                            "type":  "ACTION",
+                            "parent":  "usermgmt.profile",
+                            "description":  "Save profile action",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        },
+                        {
+                            "key":  "usermgmt.profile.security",
+                            "type":  "SUBMENU",
+                            "parent":  "usermgmt.profile",
+                            "description":  "Profile security",
+                            "userGrantRequired":  false,
+                            "active":  true
+                        }
+                    ],
+    "roles":  {
+                  "ADMIN":  {
+                                "allow":  [
+                                              "api.admin.access.read",
+                                              "api.admin.access.update",
+                                              "api.admin.users.list",
+                                              "api.admin.users.role",
+                                              "api.admin.users.status",
+                                              "api.company.all.list",
+                                              "api.company.read",
+                                              "api.company.read-by-id",
+                                              "api.company.update",
+                                              "api.dashboard.cache-clear",
+                                              "api.dashboard.product",
+                                              "api.dashboard.redis-info",
+                                              "api.dashboard.stats",
+                                              "api.dashboard.users-summary",
+                                              "api.permissions.me",
+                                              "api.users.me.read",
+                                              "api.users.me.update",
+                                              "app.cache-dashboard",
+                                              "app.employer-portal",
+                                              "app.help-desk",
+                                              "usermgmt",
+                                              "usermgmt.admin",
+                                              "usermgmt.admin.change-role",
+                                              "usermgmt.admin.toggle-status",
+                                              "usermgmt.dashboard",
+                                              "usermgmt.dashboard.clear-cache",
+                                              "usermgmt.employer",
+                                              "usermgmt.employer.save-company",
+                                              "usermgmt.profile",
+                                              "usermgmt.profile.activity",
+                                              "usermgmt.profile.overview",
+                                              "usermgmt.profile.reports",
+                                              "usermgmt.profile.save",
+                                              "usermgmt.profile.security"
+                                          ],
+                                "deny":  [
+
+                                         ]
+                            },
+                  "EMPLOYER":  {
+                                   "allow":  [
+                                                 "api.company.read",
+                                                 "api.company.read-by-id",
+                                                 "api.company.update",
+                                                 "api.permissions.me",
+                                                 "api.users.me.read",
+                                                 "api.users.me.update",
+                                                 "app.cache-dashboard",
+                                                 "app.help-desk",
+                                                 "usermgmt",
+                                                 "usermgmt.employer",
+                                                 "usermgmt.employer.save-company",
+                                                 "usermgmt.profile",
+                                                 "usermgmt.profile.activity",
+                                                 "usermgmt.profile.overview",
+                                                 "usermgmt.profile.reports",
+                                                 "usermgmt.profile.save",
+                                                 "usermgmt.profile.security"
+                                             ],
+                                   "deny":  [
+                                                "app.employer-portal"
+                                            ]
+                               },
+                  "USER":  {
+                               "allow":  [
+                                             "api.permissions.me",
+                                             "api.users.me.read",
+                                             "api.users.me.update",
+                                             "app.help-desk",
+                                             "usermgmt",
+                                             "usermgmt.profile",
+                                             "usermgmt.profile.overview",
+                                             "usermgmt.profile.reports",
+                                             "usermgmt.profile.save",
+                                             "usermgmt.profile.security"
+                                         ],
+                               "deny":  [
+                                            "app.employer-portal"
+                                        ]
+                           }
+              },
+    "users":  [
+
+              ]
+}

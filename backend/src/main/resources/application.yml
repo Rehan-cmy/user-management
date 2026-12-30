@@ -1,0 +1,33 @@
+server:
+  port: 8090
+spring:
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:5433/user_db
+    username: postgres
+    password: password
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      timeout: 1000ms
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/user-management
+          jwk-set-uri: http://localhost:8080/realms/user-management/protocol/openid-connect/certs
+keycloak:
+  auth-server-url: http://localhost:8080
+  realm: user-management
+  client-id: springboot-backend
+  client-secret: backend-secret
+permission:
+  cache:
+    ttl-seconds: 60

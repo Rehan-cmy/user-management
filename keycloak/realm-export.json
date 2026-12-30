@@ -1,0 +1,79 @@
+{
+  "realm": "user-management",
+  "enabled": true,
+  "registrationAllowed": true,
+  "loginWithEmailAllowed": true,
+  "resetPasswordAllowed": true,
+  "defaultRoles": ["USER"],
+  "roles": {
+    "realm": [
+      { "name": "ADMIN", "description": "Administrator role" },
+      { "name": "EMPLOYER", "description": "Employer role" },
+      { "name": "USER", "description": "Standard user role" }
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "springboot-backend",
+      "enabled": true,
+      "publicClient": false,
+      "clientAuthenticatorType": "client-secret",
+      "serviceAccountsEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "authorizationServicesEnabled": true
+    },
+    {
+      "clientId": "angular-frontend",
+      "enabled": true,
+      "publicClient": true,
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "redirectUris": ["http://localhost:4200/*"],
+      "webOrigins": ["http://localhost:4200"]
+    }
+  ],
+  "users": [
+    {
+      "username": "admin@test.com",
+      "email": "admin@test.com",
+      "firstName": "Admin",
+      "lastName": "User",
+      "enabled": true,
+      "emailVerified": true,
+      "credentials": [{ "type": "password", "value": "ChangeMe123!", "temporary": true }],
+      "realmRoles": ["ADMIN"]
+    },
+    {
+      "username": "employer@test.com",
+      "email": "employer@test.com",
+      "firstName": "Employer",
+      "lastName": "User",
+      "enabled": true,
+      "emailVerified": true,
+      "credentials": [{ "type": "password", "value": "ChangeMe123!", "temporary": true }],
+      "realmRoles": ["EMPLOYER"]
+    },
+    {
+      "username": "user@test.com",
+      "email": "user@test.com",
+      "firstName": "Regular",
+      "lastName": "User",
+      "enabled": true,
+      "emailVerified": true,
+      "credentials": [{ "type": "password", "value": "ChangeMe123!", "temporary": true }],
+      "realmRoles": ["USER"]
+    },
+    {
+      "username": "service-account-springboot-backend",
+      "enabled": true,
+      "emailVerified": true,
+      "serviceAccountClientId": "springboot-backend",
+      "clientRoles": {
+        "realm-management": [
+          "view-users",
+          "query-users"
+        ]
+      }
+    }
+  ]
+}
